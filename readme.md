@@ -52,11 +52,17 @@ It is designed with a clean separation of concerns and structured class-based ar
 ---
 
 ## 📁 Project Structure
-├── Main.java // Application entry point
-├── Hotel.java // Business logic layer
-├── Customer.java // Data model
+
+```
+Hotel-Management-System
+│
+├── Main.java        # Application entry point
+├── Hotel.java       # Business logic layer
+├── Customer.java    # Data model
 ├── .gitignore
 └── README.md
+```
+
 
 ## ▶️ How to Run the Project
 
